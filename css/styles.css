@@ -1,0 +1,95 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: rgb(1, 134, 134);
+  display: flex;
+  justify-content: center;
+  height: 100vh;
+  align-items: center;
+}
+.widget-container {
+  width: 500px;
+  height: 500px;
+  background-color: rgb(255, 255, 255);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: rgb(99, 99, 99);
+  font-family: Arial, Helvetica, sans-serif;
+}
+.face {
+  width: 150px;
+  height: 150px;
+  background-color: rgb(251, 214, 133);
+  border-radius: 50%;
+}
+.face .eyes {
+  display: flex;
+  justify-content: space-between;
+  width: 90px;
+  position: relative;
+  left: 50%;
+  transform: translate(-50%, 0);
+  top: 20%;
+}
+.face .eyes .eye {
+  background-color: rgb(32, 24, 78);
+  width: 30px;
+  height: 35px;
+  border-radius: 50%;
+}
+
+.face .good-mouth{
+  background-color: rgb(32, 24, 78);
+  width: 75px;
+  height: 37px;
+  border-radius: 10px 10px 150px 150px;
+  position: relative;
+  left: 50%;
+  transform: translate(-50%, 0);
+  bottom: -50px;
+}
+.face .okay-mouth {
+  background-color: rgb(32, 24, 78);
+  width: 75px;
+  height: 18px;
+  border-radius: 10px;
+  position: relative;
+  left: 50%;
+  transform: translate(-50%, 0);
+  bottom: -60px;
+}
+.face .bad-mouth {
+  background-color: rgb(32, 24, 78);
+  width: 75px;
+  height: 37px;
+  border-radius: 150px 150px 10px 10px;
+  position: relative;
+  left: 50%;
+  transform: translate(-50%, 0);
+  bottom: -50px;
+}
+.ratings-container {
+  display: flex;
+  width: 300px;
+  justify-content: space-between;
+  padding: 10px 0;
+}
+.ratings-container .rating-container div {
+  width: 50px;
+  height: 50px;
+  background-color: rgb(255, 0, 0);
+  border-radius: 50%;
+}
+.ratings-container .rating-container #bad {
+  background-color: rgb(216, 71, 71);
+}
+.ratings-container .rating-container #okay {
+  background-color: rgb(79, 186, 194);
+}
+.ratings-container .rating-container #good {
+  background-color: rgb(79, 194, 89);
+}
